@@ -1,0 +1,16 @@
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\bin\Debug\GamingStoreApplication.exe.config
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\bin\Debug\GamingStoreApplication.exe
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\bin\Debug\GamingStoreApplication.pdb
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.csproj.AssemblyReference.cache
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.Form1.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.Properties.Resources.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.csproj.GenerateResource.cache
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.csproj.CoreCompileInputs.cache
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.exe
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.pdb
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.AboutBox1.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.frmMain.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.frmCategory.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.frmAddNewSeller.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.AddAdmin.resources
+D:\VISUAL STUDIO PROJECTS\GamingStoreApplication\GamingStoreApplication\obj\Debug\GamingStoreApplication.AddProduct.resources
